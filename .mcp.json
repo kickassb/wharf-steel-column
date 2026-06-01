@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ppt": {
+      "command": "ppt_mcp_server"
+    }
+  }
+}
